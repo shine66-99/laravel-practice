@@ -1,10 +1,10 @@
 
-  GET|HEAD       / .............................................................................................. home
-  GET|HEAD       about .............................................................................. routes/web.php:7
-  GET|HEAD       hello/{name?} ............................................................. hello › routes/web.php:15
-  GET|HEAD       posts/{id} ........................................................... posts.show › routes/web.php:23
-  GET|HEAD       posts/{post}/comments/{comment} ................................................... routes/web.php:19
-  GET|HEAD       user/{id} ......................................................................... routes/web.php:11
+  GET|HEAD       / ........................................................................ home › PageController@home
+  GET|HEAD       about .......................................................................... PageController@about
+  GET|HEAD       hello/{name?} .......................................................... hello › PageController@hello
+  GET|HEAD       posts/{id} ..................................................... posts.show › PageController@showPost
+  GET|HEAD       posts/{post}/comments/{comment} .......................................... PageController@showComment
+  GET|HEAD       user/{id} ....................................................................... PageController@show
 
                                                                                                     Showing [6] routes
 
